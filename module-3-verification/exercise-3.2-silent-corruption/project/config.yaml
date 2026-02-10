@@ -1,0 +1,35 @@
+app:
+  name: "inventory-tracker"
+  version: "3.2.1"
+  debug: false
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  workers: 4
+  timeout: 30
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "inventory"
+  pool_size: 10
+  ssl: false
+
+cache:
+  host: "localhost"
+  port: 6379
+  ttl: 3600
+  max_connections: 20
+
+logging:
+  level: "info"
+  format: "json"
+  output: "stdout"
+
+api:
+  rate_limit: 100
+  cors_origins:
+    - "http://localhost:3000"
+  auth_endpoint: "https://auth.company.com/verify"
+  timeout: 10

@@ -1,0 +1,16 @@
+sku,name,category,price,quantity,supplier,last_updated
+EL-1001,Wireless Mouse,Electronics,29.99,145,TechSupply Co,2024-11-15
+EL-1002,USB-C Hub 7-port,Electronics,49.99,67,TechSupply Co,2024-11-10
+EL-1003,Mechanical Keyboard,Electronics,89.99,23,KeyboardWorld,2024-10-28
+OF-2001,A4 Paper (500 sheets),Office Supplies,12.99,412,PaperMart,2024-11-18
+OF-2002,Whiteboard Markers (12pk),Office Supplies,8.49,89,PaperMart,2024-11-01
+OF-2003,Desk Organizer,Office Supplies,24.99,56,OrganizeIt,2024-09-15
+FN-3001,Ergonomic Chair,Furniture,349.99,8,FurniturePro,2024-11-20
+FN-3002,Standing Desk,Furniture,499.99,3,FurniturePro,2024-11-05
+FN-3003,Monitor Arm,Furniture,79.99,31,FurniturePro,2024-10-22
+EL-1004,Webcam 1080p,Electronics,44.99,92,TechSupply Co,2024-11-12
+EL-1005,Noise Cancelling Headphones,Electronics,199.99,15,AudioTech,2024-10-30
+OF-2004,Sticky Notes (24 pack),Office Supplies,6.99,234,PaperMart,2024-11-08
+FN-3004,Filing Cabinet,Furniture,159.99,12,FurniturePro,2024-08-20
+EL-1006,Portable SSD 1TB,Electronics,109.99,41,StoragePlus,2024-11-14
+OF-2005,Binder Clips Assorted,Office Supplies,4.99,178,PaperMart,2024-07-22

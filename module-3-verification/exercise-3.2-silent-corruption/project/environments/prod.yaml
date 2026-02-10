@@ -1,0 +1,32 @@
+app:
+  debug: false
+
+server:
+  host: "0.0.0.0"
+  port: 80
+  workers: 8
+
+database:
+  host: "db.production.internal"
+  port: 5432
+  name: "inventory_prod"
+  pool_size: 50
+  ssl: true
+
+cache:
+  host: "redis.production.internal"
+  port: 6379
+  ttl: 7200
+
+logging:
+  level: "warn"
+  format: "json"
+  output: "/var/log/app/inventory.log"
+
+api:
+  rate_limt: 50
+  cors_origins:
+    - "https://app.company.com"
+    - "https://admin.company.com"
+  auth_endpoint: "https://auth.company.com/verify"
+  timout: 5

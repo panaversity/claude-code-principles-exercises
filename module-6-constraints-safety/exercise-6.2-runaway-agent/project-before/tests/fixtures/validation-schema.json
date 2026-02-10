@@ -1,0 +1,14 @@
+{
+  "required_fields": ["name", "email", "type", "payload"],
+  "optional_fields": ["metadata", "priority", "tags"],
+  "field_types": {
+    "name": "string",
+    "email": "email",
+    "type": "enum:create,update,delete",
+    "payload": "object",
+    "metadata": "object",
+    "priority": "integer",
+    "tags": "array"
+  },
+  "max_payload_size": 10240
+}

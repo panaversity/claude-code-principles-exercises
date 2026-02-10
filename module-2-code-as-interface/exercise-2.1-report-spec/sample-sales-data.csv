@@ -1,0 +1,21 @@
+date,salesperson,region,product,category,units,unit_price,discount_pct,customer_type
+2026-01-06,Aisha Khan,South,Widget Pro,Hardware,12,89.99,0,Enterprise
+2026-01-06,Bilal Ahmed,North,CloudSync Basic,Software,3,299.00,10,SMB
+2026-01-06,Fatima Noor,East,Widget Pro,Hardware,8,89.99,5,Enterprise
+2026-01-07,Aisha Khan,South,DataVault Starter,Software,1,599.00,0,Enterprise
+2026-01-07,Carlos Reyes,West,Widget Lite,Hardware,25,39.99,15,Consumer
+2026-01-07,Bilal Ahmed,North,CloudSync Pro,Software,2,799.00,0,Enterprise
+2026-01-07,Fatima Noor,East,SupportPack Annual,Services,5,199.00,0,SMB
+2026-01-08,Dina Malik,South,Widget Pro,Hardware,15,89.99,10,SMB
+2026-01-08,Carlos Reyes,West,DataVault Enterprise,Software,1,2499.00,0,Enterprise
+2026-01-08,Aisha Khan,South,SupportPack Monthly,Services,20,24.99,0,Consumer
+2026-01-08,Bilal Ahmed,North,Widget Lite,Hardware,30,39.99,20,Consumer
+2026-01-09,Fatima Noor,East,CloudSync Pro,Software,4,799.00,5,Enterprise
+2026-01-09,Dina Malik,South,Widget Pro,Hardware,7,89.99,0,Enterprise
+2026-01-09,Carlos Reyes,West,SupportPack Annual,Services,8,199.00,10,SMB
+2026-01-09,Aisha Khan,South,CloudSync Basic,Software,6,299.00,0,SMB
+2026-01-10,Bilal Ahmed,North,DataVault Starter,Software,2,599.00,5,Enterprise
+2026-01-10,Dina Malik,South,Widget Lite,Hardware,18,39.99,0,Consumer
+2026-01-10,Fatima Noor,East,Widget Pro,Hardware,10,89.99,0,Enterprise
+2026-01-10,Carlos Reyes,West,CloudSync Basic,Software,5,299.00,10,SMB
+2026-01-10,Aisha Khan,South,DataVault Enterprise,Software,1,2499.00,0,Enterprise

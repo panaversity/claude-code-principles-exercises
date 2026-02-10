@@ -1,0 +1,8 @@
+database:
+  host: db.prod.internal
+  port: 5432
+  name: analytics_prod
+
+server:
+  port: 8080
+  workers: 4

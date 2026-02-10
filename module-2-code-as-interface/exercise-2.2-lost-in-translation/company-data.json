@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Sara Hashmi",
+    "role": "VP of Engineering",
+    "department": "Engineering",
+    "email": "sara@company.com",
+    "phone": "+12125551001",
+    "location": "New York",
+    "start_date": "2021-03-15",
+    "photo_url": null,
+    "reports_to": null
+  },
+  {
+    "name": "Omar Farooq",
+    "role": "Senior Backend Engineer",
+    "department": "Engineering",
+    "email": "omar@company.com",
+    "phone": "+12125551002",
+    "location": "New York",
+    "start_date": "2022-01-10",
+    "photo_url": "photos/omar.jpg",
+    "reports_to": "Sara Hashmi"
+  },
+  {
+    "name": "Priya Sharma",
+    "role": "Frontend Engineer",
+    "department": "Engineering",
+    "email": "priya@company.com",
+    "phone": null,
+    "location": null,
+    "start_date": "2023-06-01",
+    "photo_url": "photos/priya.jpg",
+    "reports_to": "Sara Hashmi"
+  },
+  {
+    "name": "James Chen",
+    "role": "DevOps Engineer",
+    "department": "Engineering",
+    "email": "james@company.com",
+    "phone": "+14155551003",
+    "location": "San Francisco",
+    "start_date": "2022-09-20",
+    "photo_url": "photos/james.jpg",
+    "reports_to": "Sara Hashmi"
+  },
+  {
+    "name": "Ayesha Malik",
+    "role": "Head of Product",
+    "department": "Product",
+    "email": "ayesha@company.com",
+    "phone": "+12125551004",
+    "location": "New York",
+    "start_date": "2021-06-01",
+    "photo_url": "photos/ayesha.jpg",
+    "reports_to": null
+  },
+  {
+    "name": "David Kim",
+    "role": "Product Manager",
+    "department": "Product",
+    "email": "david@company.com",
+    "phone": "+14155551005",
+    "location": "San Francisco",
+    "start_date": "2023-01-15",
+    "photo_url": null,
+    "reports_to": "Ayesha Malik"
+  },
+  {
+    "name": "Zainab Hussain",
+    "role": "Product Analyst",
+    "department": "Product",
+    "email": "zainab@company.com",
+    "phone": "+12125551006",
+    "location": "New York",
+    "start_date": "2024-02-01",
+    "photo_url": "photos/zainab.jpg",
+    "reports_to": "Ayesha Malik"
+  },
+  {
+    "name": "Lena Muller",
+    "role": "Design Lead",
+    "department": "Design",
+    "email": "lena@company.com",
+    "phone": "+14155551007",
+    "location": "San Francisco",
+    "start_date": "2022-03-01",
+    "photo_url": "photos/lena.jpg",
+    "reports_to": null
+  },
+  {
+    "name": "Tariq Abbas",
+    "role": "UX Designer",
+    "department": "Design",
+    "email": "tariq@company.com",
+    "phone": null,
+    "location": null,
+    "start_date": "2023-08-15",
+    "photo_url": null,
+    "reports_to": "Lena Muller"
+  },
+  {
+    "name": "Maria Santos",
+    "role": "Visual Designer",
+    "department": "Design",
+    "email": "maria@company.com",
+    "phone": "+12125551008",
+    "location": "New York",
+    "start_date": "2024-01-10",
+    "photo_url": "photos/maria.jpg",
+    "reports_to": "Lena Muller"
+  },
+  {
+    "name": "Hassan Ali",
+    "role": "Marketing Director",
+    "department": "Marketing",
+    "email": "hassan@company.com",
+    "phone": "+12125551009",
+    "location": "New York",
+    "start_date": "2021-09-01",
+    "photo_url": "photos/hassan.jpg",
+    "reports_to": null
+  },
+  {
+    "name": "Nadia Khan",
+    "role": "Content Strategist",
+    "department": "Marketing",
+    "email": "nadia@company.com",
+    "phone": "+14155551010",
+    "location": "San Francisco",
+    "start_date": "2023-04-01",
+    "photo_url": "photos/nadia.jpg",
+    "reports_to": "Hassan Ali"
+  },
+  {
+    "name": "Alex Rivera",
+    "role": "Growth Marketer",
+    "department": "Marketing",
+    "email": "alex@company.com",
+    "phone": null,
+    "location": "Austin",
+    "start_date": "2024-06-15",
+    "photo_url": null,
+    "reports_to": "Hassan Ali"
+  },
+  {
+    "name": "Farah Siddiqui",
+    "role": "Operations Manager",
+    "department": "Operations",
+    "email": "farah@company.com",
+    "phone": "+12125551011",
+    "location": "New York",
+    "start_date": "2021-01-15",
+    "photo_url": "photos/farah.jpg",
+    "reports_to": null
+  },
+  {
+    "name": "Ravi Patel",
+    "role": "IT Administrator",
+    "department": "Operations",
+    "email": "ravi@company.com",
+    "phone": "+12125551012",
+    "location": "New York",
+    "start_date": "2022-07-01",
+    "photo_url": "photos/ravi.jpg",
+    "reports_to": "Farah Siddiqui"
+  },
+  {
+    "name": "Sana Qureshi",
+    "role": "Office Coordinator",
+    "department": "Operations",
+    "email": "sana@company.com",
+    "phone": "+12125551013",
+    "location": "New York",
+    "start_date": "2024-03-01",
+    "photo_url": null,
+    "reports_to": "Farah Siddiqui"
+  },
+  {
+    "name": "Imran Haider",
+    "role": "Finance Director",
+    "department": "Finance",
+    "email": "imran@company.com",
+    "phone": "+12125551014",
+    "location": "New York",
+    "start_date": "2021-04-01",
+    "photo_url": "photos/imran.jpg",
+    "reports_to": null
+  },
+  {
+    "name": "Lisa Park",
+    "role": "Accountant",
+    "department": "Finance",
+    "email": "lisa@company.com",
+    "phone": "+12125551015",
+    "location": "New York",
+    "start_date": "2023-02-15",
+    "photo_url": "photos/lisa.jpg",
+    "reports_to": "Imran Haider"
+  }
+]

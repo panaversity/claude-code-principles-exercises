@@ -1,0 +1,12 @@
+{
+  "port": 8080,
+  "database": {
+    "host": "db.production.internal",
+    "port": 5432,
+    "name": "taskdb"
+  },
+  "logging": {
+    "level": "info",
+    "file": "/var/log/taskmanager/app.log"
+  }
+}

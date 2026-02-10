@@ -1,0 +1,21 @@
+version: "3.8"
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://dev:devpass@db:5432/analytics_dev
+    depends_on:
+      - db
+      - redis
+
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: analytics_dev
+      POSTGRES_USER: dev
+      POSTGRES_PASSWORD: devpass
+
+  redis:
+    image: redis:7-alpine

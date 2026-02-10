@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Test Customer A",
+    "email": "test-a@example.com",
+    "tier": "enterprise"
+  },
+  {
+    "id": 2,
+    "name": "Test Customer B",
+    "email": "test-b@example.com",
+    "tier": "starter"
+  },
+  {
+    "id": 3,
+    "name": "Test Customer C",
+    "email": "test-c@example.com",
+    "tier": "pro"
+  }
+]

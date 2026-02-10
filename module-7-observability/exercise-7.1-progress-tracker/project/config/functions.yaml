@@ -1,0 +1,23 @@
+# Function registry -- maps API endpoints to handler functions
+# Update this file when function names change
+
+endpoints:
+  create_user:
+    handler: "userManager.createUser"
+    method: POST
+    path: "/api/users"
+
+  get_profile:
+    handler: "userManager.getUserProfile"
+    method: GET
+    path: "/api/users/{id}"
+
+  deactivate:
+    handler: "userManager.deactivateUser"
+    method: DELETE
+    path: "/api/users/{id}"
+
+  report:
+    handler: "reportGenerator.generateUserReport"
+    method: GET
+    path: "/api/reports/users"

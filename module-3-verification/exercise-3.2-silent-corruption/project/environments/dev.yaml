@@ -1,0 +1,32 @@
+app:
+  debug: true
+
+server:
+  host: "127.0.0.1"
+  port: 3000
+  workers: 1
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "inventory_dev"
+  pool_size: 5
+  ssl: false
+
+cache:
+  host: "localhost"
+  port: 6379
+  ttl: 60
+
+logging:
+  level: "debug"
+  format: "text"
+  output: "stdout"
+
+api:
+  rate_limit: 1000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://localhost:5173"
+  auth_endpoint: "http://localhost:9000/verify"
+  timeout: 30
