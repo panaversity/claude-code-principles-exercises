@@ -1,0 +1,32 @@
+[
+  {
+    "email": "dave@company.com",
+    "name": "Dave Wilson",
+    "slack_id": "U01ABC123",
+    "team": "backend"
+  },
+  {
+    "email": "sarah@company.com",
+    "name": "Sarah Chen",
+    "slack_id": "U01DEF456",
+    "team": "frontend"
+  },
+  {
+    "email": "ali@company.com",
+    "name": "Ali Hassan",
+    "slack_id": "U01GHI789",
+    "team": "backend"
+  },
+  {
+    "email": "priya@company.com",
+    "name": "Priya Patel",
+    "slack_id": "U01JKL012",
+    "team": "devops"
+  },
+  {
+    "email": "mike@company.com",
+    "name": "Mike Torres",
+    "slack_id": "U01MNO345",
+    "team": "frontend"
+  }
+]

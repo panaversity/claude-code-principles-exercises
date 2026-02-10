@@ -1,0 +1,16 @@
+Session 1 (Jan 3): Set up basic project. FastAPI + SQLAlchemy. Created models, routes, basic CRUD.
+
+Session 2 (Jan 5): Added Slack integration. Tried to add teams but gave up. Added seed data SQL file.
+
+Session 3 (Jan 8): Added analytics module. Not sure if it's connected properly. Also tried to add Celery for async reminders but requirements got messy.
+
+Session 4 (Jan 10): Added Notification model. Tried to set up Alembic migrations but something went wrong. Also updated to "v2.0.0" but didn't really change much.
+
+Session 5 (Jan 12): Tried to add caching with Redis. Added config to settings.yaml but didn't actually implement it in the code. Also tried to fix the weekly report but introduced a bug.
+
+Session 6 (Jan 15): Tried to fix tests. Some pass, some don't. Gave up and moved on to other things.
+
+---
+These notes are from memory. We didn't keep proper records of what changed in each session.
+We don't have a CLAUDE.md or any project configuration for Claude.
+Everything was "just ask Claude to do it" with no structure.

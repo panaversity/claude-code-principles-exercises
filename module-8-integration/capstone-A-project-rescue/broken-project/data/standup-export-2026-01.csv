@@ -1,0 +1,10 @@
+user_id,yesterday,today,blockers,submitted_at
+1,"Worked on API endpoints","Continue API work","Waiting for DB access",2026-01-06 09:15:00
+2,"Fixed CSS layout bugs","Start React migration","",2026-01-06 09:22:00
+3,"Code review for PR #45","Implement caching layer","Redis connection issues",2026-01-06 09:30:00
+1,"Continued API work","Write tests for endpoints","",2026-01-07 09:10:00
+2,"React migration started","Continue migration","Need design specs",2026-01-07 09:18:00
+4,"Set up CI/CD pipeline","Configure staging env","",2026-01-07 09:45:00
+1,"Wrote 15 unit tests","Fix failing tests","Test DB config broken",2026-01-08 09:12:00
+3,"Caching layer done","Deploy to staging","",2026-01-08 09:25:00
+5,"Updated documentation","Start new feature","Blocked by backend API",2026-01-08 10:00:00

@@ -1,0 +1,35 @@
+# Application settings
+# Last updated: ??? (nobody knows)
+
+app:
+  name: Standup Bot
+  version: 1.0.0  # README says 2.0.0, main.py says 2.0.0, this says 1.0.0
+  host: 0.0.0.0
+  port: 8000
+
+database:
+  pool_size: 5
+  max_overflow: 10
+  echo: true  # SQL logging in production!
+
+slack:
+  enabled: true
+  channel: "#daily-standup"
+  reminder_time: "09:00"
+  timezone: "America/New_York"  # config.py says UTC
+
+reports:
+  weekly_day: "friday"
+  export_path: "/tmp/reports"
+  format: "json"
+
+# Claude added these in session 5 but they're not referenced anywhere
+cache:
+  backend: "redis"
+  ttl: 3600
+  prefix: "standup:"
+
+notifications:
+  email_enabled: false
+  slack_dm_enabled: true
+  digest_frequency: "daily"
